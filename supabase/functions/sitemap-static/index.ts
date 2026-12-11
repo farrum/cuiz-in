@@ -229,6 +229,7 @@ serve(async (req) => {
         { loc: '/cricket-quiz', changefreq: 'weekly', priority: '0.9' },
         { loc: '/bollywood-quiz', changefreq: 'weekly', priority: '0.9' },
         { loc: '/gk-quiz', changefreq: 'weekly', priority: '0.9' },
+        { loc: '/gk-questions', changefreq: 'weekly', priority: '0.9' },
         { loc: '/topics/indian-history', changefreq: 'weekly', priority: '0.8' },
         { loc: '/topics/bollywood', changefreq: 'weekly', priority: '0.8' },
         { loc: '/topics/cricket', changefreq: 'weekly', priority: '0.8' },

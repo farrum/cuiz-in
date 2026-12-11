@@ -376,7 +376,7 @@ const CATEGORIES = [
 
 // --- Static content / utility pages (unique titles + descriptions) ---
 // --- Static content / utility pages (unique titles + descriptions + crawler text) ---
-const { buildGkQuizBody, buildGkQuizJsonLd } = require('./gk-quiz-content.cjs');
+const { landingPage } = require('./gk-quiz-content.cjs');
 const STATIC_PAGES = {
   '/': {
     title: 'CuizIN - Play Quiz | Free Online Quiz Game',
@@ -448,39 +448,10 @@ const STATIC_PAGES = {
       </ul>
     `
   },
-  '/cricket-quiz': {
-    title: 'Cricket Quiz: 95+ Questions on IPL, World Cup & Legends | CuizIN',
-    description: 'Play the ultimate cricket quiz online. Test your knowledge of IPL, ICC World Cup, Sachin, Kohli, Dhoni, records, and cricket history with free scoring.',
-    bodyHtml: `
-      <h1>Cricket Quiz — Test Your Cricket Knowledge</h1>
-      <p>Cricket is more than a sport in India — it is a passion. Test your knowledge across IPL seasons, ICC World Cups, batting milestones, bowling records, and legends like Sachin Tendulkar, MS Dhoni, and Virat Kohli.</p>
-      <p><a href="/topics/cricket"><strong>Start Playing Cricket Quiz &rarr;</strong></a></p>
-    `
-  },
-  '/bollywood-quiz': {
-    title: 'Bollywood Quiz: Movies, Songs, Actors & Dialogues | CuizIN',
-    description: 'Play the biggest Bollywood quiz online. Answer questions on classic films, blockbuster songs, iconic stars, dialogues, and cinema trivia on CuizIN.',
-    bodyHtml: `
-      <h1>Bollywood Quiz — Hindi Cinema, Songs & Stars</h1>
-      <p>Put your Hindi cinema knowledge to the test with questions covering classic movies, timeless songs, superstar careers, and famous dialogues from Sholay to modern blockbusters.</p>
-      <p><a href="/topics/bollywood"><strong>Start Playing Bollywood Quiz &rarr;</strong></a></p>
-    `
-  },
-  '/gk-quiz': {
-    title: 'GK Quiz: 30 General Knowledge Questions with Answers | CuizIN',
-    description: 'Free GK quiz with 30 general knowledge questions, answers and explanations on Indian polity, history, geography, science and sports. Practice for SSC & UPSC.',
-    bodyHtml: buildGkQuizBody(),
-    jsonLd: buildGkQuizJsonLd()
-  },
-  '/gk-questions': {
-    title: '1000+ GK Questions with Answers for Competitive Exams | CuizIN',
-    description: 'Practice 1000+ GK questions with answers for competitive exams: history, geography, science, sports, and general awareness. Free timed quiz mode on CuizIN.',
-    bodyHtml: `
-      <h1>1000+ GK Questions with Answers for Competitive Exams</h1>
-      <p>Read verified questions and answers covering general knowledge, Indian geography, freedom struggle, basic science, and global organizations.</p>
-      <p><a href="/categories/general-knowledge">Browse GK Questions</a></p>
-    `
-  },
+  '/cricket-quiz': landingPage('cricket-quiz'),
+  '/bollywood-quiz': landingPage('bollywood-quiz'),
+  '/gk-quiz': landingPage('gk-quiz'),
+  '/gk-questions': landingPage('gk-questions'),
   '/stories': {
     title: 'Trivia Web Stories | Fast Visual Quiz Clips | CuizIN',
     description: 'Experience interactive trivia Web Stories on CuizIN. Tap through visual quiz questions, test your fast reflexes, and discover fascinating trivia facts.',

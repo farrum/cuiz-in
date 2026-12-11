@@ -1,0 +1,951 @@
+{
+ "gk-quiz": {
+  "title": "GK Quiz: 30 General Knowledge Questions with Answers | CuizIN",
+  "description": "Play a free GK quiz online. Read 30 general knowledge questions with answers and explanations on Indian polity, history, geography, science and sports.",
+  "h1": "GK Quiz — General Knowledge Questions & Answers",
+  "intro": "Practice daily with bite-sized GK quizzes that mirror competitive exam formats like SSC, UPSC and banking. Below are 30 general knowledge questions with answers and short explanations covering Indian polity, history, geography, science, culture and sports.",
+  "listHeading": "30 GK Questions with Answers",
+  "grouped": false,
+  "cta": {
+   "href": "/categories/general-knowledge",
+   "label": "Start Playing GK Quiz"
+  },
+  "links": [
+   [
+    "/gk-questions",
+    "More GK questions with answers"
+   ],
+   [
+    "/topics/indian-history",
+    "Indian History questions"
+   ],
+   [
+    "/topics/world-geography",
+    "World Geography questions"
+   ],
+   [
+    "/topics/science-technology",
+    "Science & Technology questions"
+   ],
+   [
+    "/cricket-quiz",
+    "Cricket quiz"
+   ],
+   [
+    "/bollywood-quiz",
+    "Bollywood quiz"
+   ]
+  ],
+  "questions": [
+   {
+    "q": "Who is known as the \"Father of the Indian Constitution\"?",
+    "a": "Dr. B. R. Ambedkar",
+    "e": "Ambedkar chaired the Drafting Committee of the Constituent Assembly, which prepared the Constitution adopted in 1949.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "On which date did the Constitution of India come into force?",
+    "a": "26 January 1950",
+    "e": "It was adopted on 26 November 1949 and came into force on 26 January 1950, celebrated as Republic Day.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Who was the first President of India?",
+    "a": "Dr. Rajendra Prasad",
+    "e": "Rajendra Prasad served from 1950 to 1962 and is the only President elected for two full terms.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Who was the first Prime Minister of independent India?",
+    "a": "Jawaharlal Nehru",
+    "e": "Nehru served from 1947 until his death in 1964, the longest tenure of any Indian Prime Minister.",
+    "t": "Indian History"
+   },
+   {
+    "q": "In which year did the Jallianwala Bagh massacre take place?",
+    "a": "1919",
+    "e": "On 13 April 1919, troops under General Dyer fired on a crowd in Amritsar, a turning point in the freedom struggle.",
+    "t": "Indian History"
+   },
+   {
+    "q": "Which movement did Mahatma Gandhi launch in August 1942?",
+    "a": "Quit India Movement",
+    "e": "Gandhi gave the call \"Do or Die\" at the Bombay session of the Congress on 8 August 1942.",
+    "t": "Indian History"
+   },
+   {
+    "q": "Which Mughal emperor built the Taj Mahal?",
+    "a": "Shah Jahan",
+    "e": "Shah Jahan built it in Agra in memory of his wife Mumtaz Mahal; it is a UNESCO World Heritage Site.",
+    "t": "Indian History"
+   },
+   {
+    "q": "Who founded the Maurya Empire?",
+    "a": "Chandragupta Maurya",
+    "e": "Chandragupta founded the empire around 322 BCE with guidance from his adviser Chanakya.",
+    "t": "Indian History"
+   },
+   {
+    "q": "What is the longest river in India?",
+    "a": "Ganga",
+    "e": "The Ganga flows about 2,525 km from the Gangotri Glacier to the Bay of Bengal.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which is the largest state of India by area?",
+    "a": "Rajasthan",
+    "e": "Rajasthan covers about 342,000 sq km, roughly 10% of India's land area.",
+    "t": "Geography"
+   },
+   {
+    "q": "What is the highest mountain peak in the world?",
+    "a": "Mount Everest",
+    "e": "Everest stands at about 8,849 m on the Nepal–China border.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which is the largest ocean on Earth?",
+    "a": "Pacific Ocean",
+    "e": "The Pacific covers about a third of the Earth's surface — more than all land combined.",
+    "t": "Geography"
+   },
+   {
+    "q": "What is the capital of Australia?",
+    "a": "Canberra",
+    "e": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
+    "t": "World Geography"
+   },
+   {
+    "q": "Which is the smallest country in the world by area?",
+    "a": "Vatican City",
+    "e": "Vatican City covers about 0.44 sq km and is located inside Rome, Italy.",
+    "t": "World Geography"
+   },
+   {
+    "q": "What is the chemical symbol for gold?",
+    "a": "Au",
+    "e": "The symbol comes from the Latin word \"aurum\", meaning gold.",
+    "t": "Science"
+   },
+   {
+    "q": "Which planet is known as the \"Red Planet\"?",
+    "a": "Mars",
+    "e": "Iron oxide (rust) on its surface gives Mars its reddish colour.",
+    "t": "Science"
+   },
+   {
+    "q": "Which gas do plants absorb from the air for photosynthesis?",
+    "a": "Carbon dioxide",
+    "e": "Plants use carbon dioxide, water and sunlight to make glucose, releasing oxygen.",
+    "t": "Science"
+   },
+   {
+    "q": "What is the powerhouse of the cell?",
+    "a": "Mitochondria",
+    "e": "Mitochondria produce most of the cell's energy in the form of ATP.",
+    "t": "Science"
+   },
+   {
+    "q": "Which vitamin does the human body make when skin is exposed to sunlight?",
+    "a": "Vitamin D",
+    "e": "UVB rays help the skin produce vitamin D, which is essential for strong bones.",
+    "t": "Science"
+   },
+   {
+    "q": "What is the SI unit of force?",
+    "a": "Newton",
+    "e": "One newton is the force that accelerates a 1 kg mass at 1 m/s².",
+    "t": "Science"
+   },
+   {
+    "q": "Who proposed the theory of relativity?",
+    "a": "Albert Einstein",
+    "e": "Einstein published special relativity in 1905 and general relativity in 1915.",
+    "t": "Science"
+   },
+   {
+    "q": "What was the name of India's first satellite?",
+    "a": "Aryabhata",
+    "e": "Aryabhata was launched on 19 April 1975 with help from the Soviet Union.",
+    "t": "Science & Space"
+   },
+   {
+    "q": "Which Indian mission made India the first country to land near the Moon's south pole?",
+    "a": "Chandrayaan-3",
+    "e": "Chandrayaan-3's Vikram lander touched down on 23 August 2023, now marked as National Space Day.",
+    "t": "Science & Space"
+   },
+   {
+    "q": "Who wrote India's national anthem \"Jana Gana Mana\"?",
+    "a": "Rabindranath Tagore",
+    "e": "Tagore also wrote Bangladesh's anthem and won the Nobel Prize in Literature in 1913.",
+    "t": "Culture"
+   },
+   {
+    "q": "What is the national animal of India?",
+    "a": "Bengal Tiger",
+    "e": "The tiger was adopted as the national animal in 1973, the year Project Tiger began.",
+    "t": "Culture"
+   },
+   {
+    "q": "Who wrote the play \"Hamlet\"?",
+    "a": "William Shakespeare",
+    "e": "Hamlet, written around 1600, is one of Shakespeare's best-known tragedies.",
+    "t": "Literature"
+   },
+   {
+    "q": "Which country won the first ICC Cricket World Cup in 1975?",
+    "a": "West Indies",
+    "e": "West Indies beat Australia in the final at Lord's, led by Clive Lloyd.",
+    "t": "Sports"
+   },
+   {
+    "q": "In which year did India win its first Cricket World Cup?",
+    "a": "1983",
+    "e": "Kapil Dev's team beat West Indies at Lord's on 25 June 1983.",
+    "t": "Sports"
+   },
+   {
+    "q": "How many players are there on a football team on the field?",
+    "a": "11",
+    "e": "Each side fields 11 players, including the goalkeeper.",
+    "t": "Sports"
+   },
+   {
+    "q": "Where is the headquarters of the United Nations?",
+    "a": "New York City",
+    "e": "The UN headquarters in Manhattan has served as its main seat since 1952.",
+    "t": "World Affairs"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a GK quiz?",
+    "a": "A GK (general knowledge) quiz tests what you know about history, geography, science, polity, sports and current affairs. CuizIN quizzes are free and show an explanation after each answer."
+   },
+   {
+    "q": "Are these GK questions useful for SSC, UPSC and banking exams?",
+    "a": "Yes. The questions cover the static GK topics that appear often in SSC, UPSC prelims, railway and banking exams, such as Indian polity, history and basic science."
+   },
+   {
+    "q": "Is the CuizIN GK quiz free?",
+    "a": "Yes. You can play without paying. Guests can answer up to 30 questions a day; a free account removes that limit and saves your points and streaks."
+   },
+   {
+    "q": "How many GK questions are on CuizIN?",
+    "a": "This page shows 30 sample questions. The full General Knowledge category and related topics hold thousands more, with new questions added regularly."
+   },
+   {
+    "q": "Can I play the GK quiz on my phone?",
+    "a": "Yes. The site works in any mobile browser, and the CuizIN Android app is available on Google Play."
+   }
+  ]
+ },
+ "gk-questions": {
+  "title": "GK Questions with Answers in English for Exams | CuizIN",
+  "description": "Read 50 GK questions with answers in English on Indian polity, history, geography, science and sports, then practise thousands more free on CuizIN.",
+  "h1": "GK Questions with Answers — General Knowledge for Competitive Exams",
+  "intro": "A free set of general knowledge questions with answers in English for SSC, UPSC, Railway, banking and state exams. Each question shows the correct answer and a short explanation, grouped by topic: Indian polity, history, geography, science, sports, and books and awards.",
+  "listHeading": "50 GK Questions with Answers",
+  "grouped": true,
+  "groupSuffix": " GK Questions",
+  "cta": {
+   "href": "/quiz",
+   "label": "Practise a free GK quiz"
+  },
+  "links": [
+   [
+    "/gk-quiz",
+    "GK quiz with 30 more questions"
+   ],
+   [
+    "/categories/history",
+    "History questions"
+   ],
+   [
+    "/categories/geography",
+    "Geography questions"
+   ],
+   [
+    "/categories/science",
+    "Science questions"
+   ],
+   [
+    "/categories/sports",
+    "Sports questions"
+   ],
+   [
+    "/categories/general-knowledge",
+    "General Knowledge questions"
+   ],
+   [
+    "/browse",
+    "Browse the full question bank"
+   ]
+  ],
+  "questions": [
+   {
+    "q": "How many Fundamental Duties are listed in the Constitution of India?",
+    "a": "11",
+    "e": "Ten duties were added by the 42nd Amendment in 1976 and an eleventh by the 86th Amendment in 2002.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Which article of the Indian Constitution abolishes untouchability?",
+    "a": "Article 17",
+    "e": "Article 17 forbids the practice of untouchability in any form and makes it a punishable offence.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Who is the Supreme Commander of the Indian Armed Forces?",
+    "a": "The President of India",
+    "e": "Article 53 of the Constitution vests the supreme command of the defence forces in the President.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "What is the minimum age required to become the President of India?",
+    "a": "35 years",
+    "e": "Article 58 requires a candidate to be an Indian citizen who has completed 35 years of age.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "What is the maximum strength of the Rajya Sabha?",
+    "a": "250 members",
+    "e": "The Constitution allows up to 238 members representing states and union territories and 12 nominated by the President.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Who wrote the national song of India, \"Vande Mataram\"?",
+    "a": "Bankim Chandra Chattopadhyay",
+    "e": "The song appears in his 1882 novel Anandamath and was adopted as the national song in 1950.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Who appoints the Chief Justice of India?",
+    "a": "The President of India",
+    "e": "Under Article 124 of the Constitution, judges of the Supreme Court, including the Chief Justice, are appointed by the President.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "What is the national aquatic animal of India?",
+    "a": "Ganges river dolphin",
+    "e": "The Ganges river dolphin was declared the national aquatic animal in 2009.",
+    "t": "Indian Polity"
+   },
+   {
+    "q": "Who was the first Governor-General of independent India?",
+    "a": "Lord Mountbatten",
+    "e": "Mountbatten stayed on after 15 August 1947; C. Rajagopalachari later became the first and only Indian Governor-General.",
+    "t": "History"
+   },
+   {
+    "q": "In which year was the Battle of Plassey fought?",
+    "a": "1757",
+    "e": "Robert Clive defeated Siraj-ud-Daulah, the Nawab of Bengal, laying the foundation of British rule in India.",
+    "t": "History"
+   },
+   {
+    "q": "Who is regarded as the founder of the Indian National Congress in 1885?",
+    "a": "A. O. Hume",
+    "e": "The first session was held in Bombay in December 1885 and was presided over by W. C. Bonnerjee.",
+    "t": "History"
+   },
+   {
+    "q": "Who gave the slogan \"Give me blood, and I will give you freedom\"?",
+    "a": "Subhas Chandra Bose",
+    "e": "Bose, leader of the Indian National Army, used the slogan to rally support during the freedom struggle.",
+    "t": "History"
+   },
+   {
+    "q": "Which Indus Valley Civilisation site is famous for the Great Bath?",
+    "a": "Mohenjo-daro",
+    "e": "The Great Bath at Mohenjo-daro, in present-day Sindh, is one of the earliest known public water tanks.",
+    "t": "History"
+   },
+   {
+    "q": "Who was the first woman Prime Minister of India?",
+    "a": "Indira Gandhi",
+    "e": "Indira Gandhi first became Prime Minister in January 1966.",
+    "t": "History"
+   },
+   {
+    "q": "From which town did the Revolt of 1857 begin?",
+    "a": "Meerut",
+    "e": "Sepoys at Meerut rose against the East India Company on 10 May 1857 and marched to Delhi.",
+    "t": "History"
+   },
+   {
+    "q": "Who founded the Mughal Empire in India?",
+    "a": "Babur",
+    "e": "Babur defeated Ibrahim Lodi in the First Battle of Panipat in 1526.",
+    "t": "History"
+   },
+   {
+    "q": "In which year did Mahatma Gandhi lead the Dandi March?",
+    "a": "1930",
+    "e": "Gandhi walked from Sabarmati Ashram to Dandi between 12 March and 6 April 1930 to break the salt law.",
+    "t": "History"
+   },
+   {
+    "q": "Which Mauryan emperor embraced Buddhism after the Kalinga War?",
+    "a": "Ashoka",
+    "e": "The bloodshed of the Kalinga War, around 261 BCE, led Ashoka to adopt and spread Buddhism.",
+    "t": "History"
+   },
+   {
+    "q": "Which is the smallest state of India by area?",
+    "a": "Goa",
+    "e": "Goa covers about 3,702 sq km on the western coast.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which river is known as the \"Sorrow of Bihar\"?",
+    "a": "Kosi",
+    "e": "The Kosi frequently changes course and causes severe floods in Bihar.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which is the highest mountain peak in India?",
+    "a": "Kangchenjunga",
+    "e": "Kangchenjunga rises to about 8,586 m on the border of Sikkim and Nepal and is the third-highest peak in the world.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which major line of latitude passes through the middle of India?",
+    "a": "Tropic of Cancer",
+    "e": "The Tropic of Cancer (23.5° N) passes through eight Indian states, from Gujarat to Mizoram.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which is the largest hot desert in the world?",
+    "a": "Sahara Desert",
+    "e": "The Sahara covers about 9 million sq km across North Africa.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which is the largest continent by area?",
+    "a": "Asia",
+    "e": "Asia covers about 44.6 million sq km, roughly 30% of the Earth's land area.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which strait separates India from Sri Lanka?",
+    "a": "Palk Strait",
+    "e": "The Palk Strait lies between Tamil Nadu and the northern coast of Sri Lanka.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which Indian state has the longest coastline?",
+    "a": "Gujarat",
+    "e": "Gujarat has the longest coastline of any Indian state, along the Arabian Sea.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which is the deepest known point in the world's oceans?",
+    "a": "Mariana Trench (Challenger Deep)",
+    "e": "The Challenger Deep in the Pacific Ocean is about 10,900 m deep.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which country has the largest population in the world?",
+    "a": "India",
+    "e": "According to United Nations estimates, India overtook China as the most populous country in 2023.",
+    "t": "Geography"
+   },
+   {
+    "q": "Which gas is the most abundant in the Earth's atmosphere?",
+    "a": "Nitrogen",
+    "e": "Nitrogen makes up about 78% of the atmosphere; oxygen is about 21%.",
+    "t": "Science"
+   },
+   {
+    "q": "What is the chemical formula of common salt?",
+    "a": "NaCl",
+    "e": "Common salt is sodium chloride, made of sodium and chlorine.",
+    "t": "Science"
+   },
+   {
+    "q": "Which is the hardest naturally occurring substance?",
+    "a": "Diamond",
+    "e": "Diamond is a form of carbon and scores 10 on the Mohs hardness scale.",
+    "t": "Science"
+   },
+   {
+    "q": "Which blood group is known as the universal donor?",
+    "a": "O negative",
+    "e": "O negative red blood cells can be given to patients of any blood group in an emergency.",
+    "t": "Science"
+   },
+   {
+    "q": "How many bones are there in the adult human body?",
+    "a": "206",
+    "e": "A baby is born with around 300 bones, many of which fuse as the child grows.",
+    "t": "Science"
+   },
+   {
+    "q": "What is the SI unit of electric current?",
+    "a": "Ampere",
+    "e": "The ampere is named after the French physicist André-Marie Ampère.",
+    "t": "Science"
+   },
+   {
+    "q": "Who discovered penicillin?",
+    "a": "Alexander Fleming",
+    "e": "Fleming discovered the antibiotic in 1928 at St Mary's Hospital, London.",
+    "t": "Science"
+   },
+   {
+    "q": "Which is the largest planet in the Solar System?",
+    "a": "Jupiter",
+    "e": "Jupiter is a gas giant with more than twice the mass of all the other planets combined.",
+    "t": "Science"
+   },
+   {
+    "q": "Which metal is liquid at room temperature?",
+    "a": "Mercury",
+    "e": "Mercury (symbol Hg) melts at about −39 °C, so it is liquid at room temperature.",
+    "t": "Science"
+   },
+   {
+    "q": "Which organs filter waste from the blood in the human body?",
+    "a": "Kidneys",
+    "e": "The kidneys remove waste and excess water from the blood and produce urine.",
+    "t": "Science"
+   },
+   {
+    "q": "Which instrument is used to measure atmospheric pressure?",
+    "a": "Barometer",
+    "e": "The mercury barometer was invented by Evangelista Torricelli in 1643.",
+    "t": "Science"
+   },
+   {
+    "q": "Deficiency of which vitamin causes scurvy?",
+    "a": "Vitamin C",
+    "e": "Vitamin C (ascorbic acid) is found in citrus fruits, amla and green vegetables.",
+    "t": "Science"
+   },
+   {
+    "q": "Which is the largest organ of the human body?",
+    "a": "Skin",
+    "e": "The skin protects the body, regulates temperature and gives the sense of touch.",
+    "t": "Science"
+   },
+   {
+    "q": "Who is known as the \"Missile Man of India\"?",
+    "a": "Dr. A. P. J. Abdul Kalam",
+    "e": "Kalam led India's missile development programme and served as President from 2002 to 2007.",
+    "t": "Science"
+   },
+   {
+    "q": "How many rings are there in the Olympic symbol?",
+    "a": "5",
+    "e": "The five interlocking rings represent the union of the five inhabited continents.",
+    "t": "Sports"
+   },
+   {
+    "q": "Who won India's first individual Olympic gold medal?",
+    "a": "Abhinav Bindra",
+    "e": "Bindra won the men's 10 m air rifle event at the 2008 Beijing Olympics.",
+    "t": "Sports"
+   },
+   {
+    "q": "With which sport is the Thomas Cup associated?",
+    "a": "Badminton",
+    "e": "The Thomas Cup is the men's world team championship in badminton; India won it for the first time in 2022.",
+    "t": "Sports"
+   },
+   {
+    "q": "Which city hosted the first modern Olympic Games in 1896?",
+    "a": "Athens",
+    "e": "The first modern Olympics were held in Athens, Greece, in April 1896.",
+    "t": "Sports"
+   },
+   {
+    "q": "With which sport is Major Dhyan Chand associated?",
+    "a": "Hockey",
+    "e": "Dhyan Chand won three Olympic gold medals; his birthday, 29 August, is India's National Sports Day.",
+    "t": "Sports"
+   },
+   {
+    "q": "Who wrote the book \"The Discovery of India\"?",
+    "a": "Jawaharlal Nehru",
+    "e": "Nehru wrote it while imprisoned at Ahmednagar Fort between 1942 and 1945; it was published in 1946.",
+    "t": "Books & Awards"
+   },
+   {
+    "q": "Which is the highest civilian award of India?",
+    "a": "Bharat Ratna",
+    "e": "The Bharat Ratna was instituted in 1954.",
+    "t": "Books & Awards"
+   },
+   {
+    "q": "Who was the first Indian to win a Nobel Prize?",
+    "a": "Rabindranath Tagore",
+    "e": "Tagore won the Nobel Prize in Literature in 1913 for Gitanjali.",
+    "t": "Books & Awards"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the most important GK questions for competitive exams?",
+    "a": "Static GK on Indian history, geography, polity and general science repeats most often in SSC, UPSC, Railway and banking exams. Start with those sections on this page, then practise mixed sets daily."
+   },
+   {
+    "q": "How many GK questions should I practise every day?",
+    "a": "Practising 20 to 30 general knowledge questions with answers every day is enough to build long-term recall. Regular short practice works better than long, occasional sessions."
+   },
+   {
+    "q": "Are these GK questions with answers free?",
+    "a": "Yes. Every question and answer on CuizIN is free to read and free to practise as a timed quiz. Guests can answer up to 30 questions a day; a free account removes that limit."
+   },
+   {
+    "q": "Are the GK questions in English?",
+    "a": "Yes. All questions, answers and explanations on this page are in English."
+   },
+   {
+    "q": "How do I remember general knowledge answers for longer?",
+    "a": "Try to answer each question before you read the answer, then revisit the ones you got wrong after a day and again after a week."
+   }
+  ]
+ },
+ "cricket-quiz": {
+  "title": "Cricket Quiz Questions with Answers: IPL, World Cup | CuizIN",
+  "description": "Try 20 cricket quiz questions with answers on the World Cup, IPL, records and legends like Sachin, Dhoni and Kapil Dev, then play the full quiz free on CuizIN.",
+  "h1": "Cricket Quiz — Test Your Cricket Knowledge",
+  "intro": "Cricket is more than a sport in India — it is a passion. Below are 20 cricket quiz questions with answers and short explanations covering the rules, the World Cup, the IPL, famous records and the history of the game.",
+  "listHeading": "20 Cricket Quiz Questions with Answers",
+  "grouped": false,
+  "cta": {
+   "href": "/topics/cricket",
+   "label": "Start Playing Cricket Quiz"
+  },
+  "links": [
+   [
+    "/categories/sports",
+    "Sports quiz"
+   ],
+   [
+    "/gk-quiz",
+    "GK quiz"
+   ],
+   [
+    "/bollywood-quiz",
+    "Bollywood quiz"
+   ],
+   [
+    "/gk-questions",
+    "GK questions with answers"
+   ]
+  ],
+  "questions": [
+   {
+    "q": "How many players does each team have on the field in cricket?",
+    "a": "11",
+    "e": "A cricket team has eleven players, one of whom keeps wicket when the side is fielding.",
+    "t": "Rules"
+   },
+   {
+    "q": "How many balls are there in one over?",
+    "a": "6",
+    "e": "An over consists of six legal deliveries bowled from one end.",
+    "t": "Rules"
+   },
+   {
+    "q": "How long is a cricket pitch?",
+    "a": "22 yards",
+    "e": "The pitch measures 22 yards (20.12 m) between the two sets of stumps.",
+    "t": "Rules"
+   },
+   {
+    "q": "What does LBW stand for?",
+    "a": "Leg Before Wicket",
+    "e": "A batter can be given out LBW when the ball would have hit the stumps but strikes the body first.",
+    "t": "Rules"
+   },
+   {
+    "q": "Who captained India to its first Cricket World Cup title in 1983?",
+    "a": "Kapil Dev",
+    "e": "India beat West Indies in the final at Lord's on 25 June 1983.",
+    "t": "World Cup"
+   },
+   {
+    "q": "Who captained India to the 2011 Cricket World Cup title?",
+    "a": "MS Dhoni",
+    "e": "India beat Sri Lanka in the final at the Wankhede Stadium, Mumbai, on 2 April 2011.",
+    "t": "World Cup"
+   },
+   {
+    "q": "Which team won the first T20 World Cup in 2007?",
+    "a": "India",
+    "e": "India beat Pakistan in the final in Johannesburg under MS Dhoni's captaincy.",
+    "t": "World Cup"
+   },
+   {
+    "q": "Which team won the 2019 Cricket World Cup?",
+    "a": "England",
+    "e": "England beat New Zealand at Lord's on boundary count after the match and the Super Over were both tied.",
+    "t": "World Cup"
+   },
+   {
+    "q": "Which team won the 2023 Cricket World Cup?",
+    "a": "Australia",
+    "e": "Australia beat India in the final in Ahmedabad on 19 November 2023.",
+    "t": "World Cup"
+   },
+   {
+    "q": "Which team won the first Indian Premier League in 2008?",
+    "a": "Rajasthan Royals",
+    "e": "Rajasthan Royals, captained by Shane Warne, beat Chennai Super Kings in the final.",
+    "t": "IPL"
+   },
+   {
+    "q": "Who was the first cricketer to score 100 international centuries?",
+    "a": "Sachin Tendulkar",
+    "e": "Tendulkar reached his 100th international century against Bangladesh in March 2012.",
+    "t": "Records"
+   },
+   {
+    "q": "Who scored the first double century in men's One Day Internationals?",
+    "a": "Sachin Tendulkar",
+    "e": "Tendulkar made 200 not out against South Africa in Gwalior in February 2010.",
+    "t": "Records"
+   },
+   {
+    "q": "Who holds the record for the highest individual score in One Day Internationals?",
+    "a": "Rohit Sharma",
+    "e": "Rohit Sharma scored 264 against Sri Lanka at Eden Gardens, Kolkata, in 2014.",
+    "t": "Records"
+   },
+   {
+    "q": "Who holds the record for the highest individual score in Test cricket?",
+    "a": "Brian Lara",
+    "e": "Lara scored 400 not out for West Indies against England in Antigua in 2004.",
+    "t": "Records"
+   },
+   {
+    "q": "Which bowler has taken the most wickets in Test cricket?",
+    "a": "Muttiah Muralitharan",
+    "e": "The Sri Lankan off-spinner finished his Test career with 800 wickets.",
+    "t": "Records"
+   },
+   {
+    "q": "Which Indian bowler took all 10 wickets in a Test innings?",
+    "a": "Anil Kumble",
+    "e": "Kumble took 10 for 74 against Pakistan in Delhi in February 1999.",
+    "t": "Records"
+   },
+   {
+    "q": "Who hit six sixes in one over at the 2007 T20 World Cup?",
+    "a": "Yuvraj Singh",
+    "e": "Yuvraj hit Stuart Broad of England for six sixes in an over in Durban.",
+    "t": "Records"
+   },
+   {
+    "q": "Which two teams play the Ashes Test series?",
+    "a": "England and Australia",
+    "e": "The Ashes dates back to 1882, when Australia beat England at The Oval.",
+    "t": "History"
+   },
+   {
+    "q": "Which ground is known as the \"Home of Cricket\"?",
+    "a": "Lord's",
+    "e": "Lord's Cricket Ground is in London and is the home of the Marylebone Cricket Club (MCC).",
+    "t": "History"
+   },
+   {
+    "q": "Who was India's first Test captain?",
+    "a": "C. K. Nayudu",
+    "e": "Nayudu led India in its first Test, against England at Lord's in 1932.",
+    "t": "History"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the cricket quiz cover?",
+    "a": "The quiz covers the rules of cricket, the ICC World Cup, the IPL, batting and bowling records, and famous players and grounds."
+   },
+   {
+    "q": "Is the cricket quiz free?",
+    "a": "Yes. You can play without paying. Guests can answer up to 30 questions a day; a free account removes that limit and saves your points and streaks."
+   },
+   {
+    "q": "Does the cricket quiz include IPL questions?",
+    "a": "Yes. The full quiz includes questions on the Indian Premier League alongside international cricket."
+   },
+   {
+    "q": "Can I play the cricket quiz on my phone?",
+    "a": "Yes. The site works in any mobile browser, and the CuizIN Android app is available on Google Play."
+   }
+  ]
+ },
+ "bollywood-quiz": {
+  "title": "Bollywood Quiz Questions with Answers: Movies & Stars | CuizIN",
+  "description": "Try 20 Bollywood quiz questions with answers on classic films, famous dialogues, songs and stars, then play the full Hindi cinema quiz free on CuizIN.",
+  "h1": "Bollywood Quiz — Hindi Cinema, Songs & Stars",
+  "intro": "Put your Hindi cinema knowledge to the test. Below are 20 Bollywood quiz questions with answers and short explanations covering classic films, famous dialogues, stars, music and awards.",
+  "listHeading": "20 Bollywood Quiz Questions with Answers",
+  "grouped": false,
+  "cta": {
+   "href": "/topics/bollywood",
+   "label": "Start Playing Bollywood Quiz"
+  },
+  "links": [
+   [
+    "/topics/movies-tv",
+    "Movies & TV quiz"
+   ],
+   [
+    "/cricket-quiz",
+    "Cricket quiz"
+   ],
+   [
+    "/gk-quiz",
+    "GK quiz"
+   ],
+   [
+    "/gk-questions",
+    "GK questions with answers"
+   ]
+  ],
+  "questions": [
+   {
+    "q": "Which is considered the first Indian full-length feature film?",
+    "a": "Raja Harishchandra",
+    "e": "Dadasaheb Phalke released the silent film in 1913.",
+    "t": "Classics"
+   },
+   {
+    "q": "Which was the first Indian sound film (talkie)?",
+    "a": "Alam Ara",
+    "e": "Alam Ara was directed by Ardeshir Irani and released in 1931.",
+    "t": "Classics"
+   },
+   {
+    "q": "Who directed the 1960 classic \"Mughal-e-Azam\"?",
+    "a": "K. Asif",
+    "e": "The film starred Dilip Kumar, Madhubala and Prithviraj Kapoor.",
+    "t": "Classics"
+   },
+   {
+    "q": "Which was the first Indian film nominated for the Academy Award for Best Foreign Language Film?",
+    "a": "Mother India",
+    "e": "Mehboob Khan's Mother India (1957) was nominated at the 1958 Academy Awards.",
+    "t": "Classics"
+   },
+   {
+    "q": "Who directed the 1975 film \"Sholay\"?",
+    "a": "Ramesh Sippy",
+    "e": "Sholay starred Dharmendra, Amitabh Bachchan, Hema Malini, Sanjeev Kumar, Jaya Bhaduri and Amjad Khan.",
+    "t": "Classics"
+   },
+   {
+    "q": "The dialogue \"Kitne aadmi the?\" is from which film?",
+    "a": "Sholay",
+    "e": "The line is spoken by the dacoit Gabbar Singh, played by Amjad Khan.",
+    "t": "Dialogues"
+   },
+   {
+    "q": "The dialogue \"Mere paas maa hai\" is from which film?",
+    "a": "Deewaar",
+    "e": "Shashi Kapoor speaks the line to Amitabh Bachchan in the 1975 film directed by Yash Chopra.",
+    "t": "Dialogues"
+   },
+   {
+    "q": "Which actor played the villain Mogambo in \"Mr. India\"?",
+    "a": "Amrish Puri",
+    "e": "His line \"Mogambo khush hua\" from the 1987 film became one of Hindi cinema's best-known dialogues.",
+    "t": "Dialogues"
+   },
+   {
+    "q": "Which actor is popularly known as \"Big B\"?",
+    "a": "Amitabh Bachchan",
+    "e": "Bachchan rose to stardom in the 1970s with films such as Zanjeer, Deewaar and Sholay.",
+    "t": "Stars"
+   },
+   {
+    "q": "Which actor is popularly known as \"King Khan\"?",
+    "a": "Shah Rukh Khan",
+    "e": "Shah Rukh Khan is also called the \"Badshah of Bollywood\".",
+    "t": "Stars"
+   },
+   {
+    "q": "Which actor was known as the \"Tragedy King\" of Hindi cinema?",
+    "a": "Dilip Kumar",
+    "e": "Dilip Kumar earned the title for roles in films such as Devdas and Andaz.",
+    "t": "Stars"
+   },
+   {
+    "q": "Who is known as \"The Showman\" of Indian cinema?",
+    "a": "Raj Kapoor",
+    "e": "Raj Kapoor acted in, directed and produced films such as Awaara and Shree 420.",
+    "t": "Stars"
+   },
+   {
+    "q": "Which actress won the Miss Universe title in 1994 before entering films?",
+    "a": "Sushmita Sen",
+    "e": "Sushmita Sen was the first Indian woman to win Miss Universe.",
+    "t": "Stars"
+   },
+   {
+    "q": "Which playback singer was known as the \"Nightingale of India\"?",
+    "a": "Lata Mangeshkar",
+    "e": "Lata Mangeshkar recorded songs for Hindi films across more than seven decades and received the Bharat Ratna in 2001.",
+    "t": "Music"
+   },
+   {
+    "q": "Which Indian composer won two Academy Awards for \"Slumdog Millionaire\"?",
+    "a": "A. R. Rahman",
+    "e": "Rahman won Best Original Score and Best Original Song (\"Jai Ho\") at the 2009 Oscars.",
+    "t": "Music"
+   },
+   {
+    "q": "In which year was \"Dilwale Dulhania Le Jayenge\" released?",
+    "a": "1995",
+    "e": "The film, directed by Aditya Chopra, starred Shah Rukh Khan and Kajol.",
+    "t": "Modern Hits"
+   },
+   {
+    "q": "Which 2001 film about villagers playing cricket against British officers was nominated for an Oscar?",
+    "a": "Lagaan",
+    "e": "Lagaan was directed by Ashutosh Gowariker and starred Aamir Khan.",
+    "t": "Modern Hits"
+   },
+   {
+    "q": "Who directed the 2009 film \"3 Idiots\"?",
+    "a": "Rajkumar Hirani",
+    "e": "The film starred Aamir Khan, R. Madhavan, Sharman Joshi and Kareena Kapoor.",
+    "t": "Modern Hits"
+   },
+   {
+    "q": "The 2016 film \"Dangal\" is based on the life of which wrestling coach?",
+    "a": "Mahavir Singh Phogat",
+    "e": "Aamir Khan played Phogat, who trained his daughters Geeta and Babita to become wrestlers.",
+    "t": "Modern Hits"
+   },
+   {
+    "q": "Which is the highest award in Indian cinema?",
+    "a": "Dadasaheb Phalke Award",
+    "e": "The award was first presented in 1969, to actress Devika Rani.",
+    "t": "Awards"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the Bollywood quiz cover?",
+    "a": "The quiz covers Hindi films from the silent era to recent hits, including actors, directors, dialogues, songs and awards."
+   },
+   {
+    "q": "Are there questions on old Bollywood films?",
+    "a": "Yes. The questions include classics such as Mother India, Mughal-e-Azam and Sholay as well as newer films."
+   },
+   {
+    "q": "Is the Bollywood quiz free?",
+    "a": "Yes. You can play without paying. Guests can answer up to 30 questions a day; a free account removes that limit and saves your points and streaks."
+   },
+   {
+    "q": "Can I play the Bollywood quiz on my phone?",
+    "a": "Yes. The site works in any mobile browser, and the CuizIN Android app is available on Google Play."
+   }
+  ]
+ }
+}

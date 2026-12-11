@@ -9,6 +9,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { createSlug, createQuestionUrl } from '@/utils/urlUtils';
 import { getCategorySlug } from '@/utils/categoryMapping';
 import { Trophy, Play, BookOpen, Loader2 } from 'lucide-react';
+import LandingQuestionList, { getLandingContent } from '@/components/seo/LandingQuestionList';
 
 export interface QuizLandingConfig {
   slug: string;           // e.g. 'cricket-quiz'
@@ -116,6 +117,8 @@ interface SampleQuestion {
 
 const QuizLandingPage: React.FC<{ slug: keyof typeof landingConfigs }> = ({ slug }) => {
   const config = landingConfigs[slug];
+  const curated = getLandingContent(config.slug);
+  const faqs = curated?.faq ?? config.faqs;
   const navigate = useNavigate();
   const [questions, setQuestions] = useState<SampleQuestion[]>([]);
   const [loading, setLoading] = useState(true);
@@ -147,7 +150,7 @@ const QuizLandingPage: React.FC<{ slug: keyof typeof landingConfigs }> = ({ slug
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: config.faqs.map(f => ({
+    mainEntity: faqs.map(f => ({
       '@type': 'Question',
       name: f.q,
       acceptedAnswer: { '@type': 'Answer', text: f.a },
@@ -166,8 +169,8 @@ const QuizLandingPage: React.FC<{ slug: keyof typeof landingConfigs }> = ({ slug
   return (
     <PageLayout>
       <SEO
-        title={config.metaTitle}
-        description={config.metaDescription}
+        title={curated?.title ?? config.metaTitle}
+        description={curated?.description ?? config.metaDescription}
         canonicalUrl={canonical}
         keywords={config.keywords}
         ogType="website"
@@ -220,10 +223,12 @@ const QuizLandingPage: React.FC<{ slug: keyof typeof landingConfigs }> = ({ slug
           </div>
         </section>
 
+        <LandingQuestionList slug={config.slug} />
+
         {/* Sample questions */}
         <section className="mb-10">
           <h2 className="text-2xl font-semibold mb-4 flex items-center gap-2">
-            <Trophy className="w-5 h-5 text-primary" /> Sample questions
+            <Trophy className="w-5 h-5 text-primary" /> More questions to explore
           </h2>
           {loading ? (
             <div className="flex justify-center py-8"><Loader2 className="w-6 h-6 animate-spin text-primary" /></div>
@@ -254,7 +259,7 @@ const QuizLandingPage: React.FC<{ slug: keyof typeof landingConfigs }> = ({ slug
         <section className="mb-10">
           <h2 className="text-2xl font-semibold mb-4">Frequently asked questions</h2>
           <div className="space-y-3">
-            {config.faqs.map((f) => (
+            {faqs.map((f) => (
               <Card key={f.q}>
                 <CardContent className="p-5">
                   <h3 className="font-semibold mb-2">{f.q}</h3>

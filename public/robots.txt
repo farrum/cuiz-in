@@ -1,5 +1,5 @@
 # Robots.txt for Cuiz.in
-# Updated: 2026-08-29 - AI & Search Engine Optimization
+# Updated: 2026-12-11 - AI & Search Engine Optimization
 
 # Default rules for all web crawlers
 User-agent: *
@@ -20,6 +20,10 @@ Allow: /our-sources
 Allow: /corrections
 Disallow: /answer/
 Allow: /quiz
+Allow: /gk-quiz
+Allow: /gk-questions
+Allow: /cricket-quiz
+Allow: /bollywood-quiz
 Allow: /quiz/question/
 Allow: /browse
 Allow: /all-questions
@@ -39,53 +43,9 @@ Allow: /terms
 Allow: /privacy
 Allow: /disclaimer
 
-# Explicitly allow AI Search & Knowledge Agents
-User-agent: GPTBot
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: ChatGPT-User
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: ClaudeBot
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: Claude-Web
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: PerplexityBot
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: Google-Extended
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: Applebot
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: Bingbot
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-User-agent: Googlebot
-Allow: /
-Disallow: /admin/
-Disallow: /profile/
-
-Crawl-delay: 1
+# Search engines and AI agents (Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot and others)
+# all follow the rules above. Separate per-bot groups were removed because a crawler
+# only reads its most specific group and would skip the Disallow lines.
 
 Sitemap: https://cuiz.in/sitemap.xml
 Host: https://cuiz.in
